@@ -46,3 +46,9 @@
         {% endif %}
     </main>
 {% endblock %}
+
+{# The React recipe pop-up (214 KiB) is only needed on this page. #}
+{% block javascripts %}
+    {{ parent() }}
+    {{ encore_entry_script_tags('index') }}
+{% endblock %}
