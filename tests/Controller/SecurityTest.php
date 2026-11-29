@@ -46,6 +46,9 @@ class SecurityTest extends DatabaseWebTestCase
 
         $this->assertResponseIsSuccessful();
         $this->assertSelectorExists('input[name="_csrf_token"]');
+        // Screen readers announce each field by its label, not its placeholder.
+        $this->assertSelectorExists('label[for="inputEmail"]');
+        $this->assertSelectorExists('label[for="inputPassword"]');
     }
 
     public function testWrongPasswordShowsErrorAndKeepsEmail(): void

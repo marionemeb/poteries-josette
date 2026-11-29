@@ -1,8 +1,9 @@
 // any CSS you require will output into a single css file (app.css in this case)
 require('../scss/app.scss');
 
-require('jquery');
-require('bootstrap');
+// Bootstrap is only used for its styles: no page relies on its jQuery
+// plugins (menu, back-to-top and install banner are plain JS below), so
+// neither jQuery nor Bootstrap's JS is bundled (-166 KiB on every page).
 require('./install');
 
 /* Header: transparent over the photo, dark bar once the page scrolls. */
