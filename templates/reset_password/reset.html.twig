@@ -4,6 +4,7 @@
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 
 {% block body %}
+<main id="contenu">
 
     {{ form_start(resetForm) }}
 <div class="limiter">
@@ -23,4 +24,5 @@
         </div>
     </div>
     {{ form_end(resetForm) }}
+</main>
     {% endblock %}

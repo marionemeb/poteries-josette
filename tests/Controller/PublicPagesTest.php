@@ -20,6 +20,9 @@ class PublicPagesTest extends WebTestCase
         $client->request('GET', $url);
 
         $this->assertResponseIsSuccessful();
+        // The "Aller au contenu" skip link targets #contenu: every page needs
+        // it, on its <main> landmark (PageSpeed flagged its absence on home).
+        $this->assertSelectorExists('main#contenu');
     }
 
     public function provideDbFreeRoutes(): iterable
@@ -29,6 +32,7 @@ class PublicPagesTest extends WebTestCase
         yield 'shop (atelier presentation, misleadingly named)' => ['/shop'];
         yield 'legal mentions' => ['/legalMentions'];
         yield 'login' => ['/login'];
+        yield 'forgot password' => ['/reset-password'];
     }
 
     public function testLegalMentionsStateTheVatExemption(): void

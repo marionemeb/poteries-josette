@@ -4,6 +4,7 @@
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 
 {% block body %}
+<main id="contenu">
     {% for flashError in app.flashes('reset_password_error') %}
         <div class="alert alert-danger" role="alert">{{ flashError }}</div>
     {% endfor %}
@@ -34,4 +35,5 @@
             </div>
         </div>
     </div>
+</main>
 {% endblock %}

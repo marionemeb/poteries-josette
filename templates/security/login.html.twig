@@ -4,6 +4,7 @@
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 
 {% block body %}
+<main id="contenu">
     {% if error %}
         <div class="alert alert-danger">{{ error.messageKey|trans(error.messageData, 'security') }}</div>
     {% endif %}
@@ -55,4 +56,5 @@
                 </div>
             </div>
     </form>
+</main>
 {% endblock %}
