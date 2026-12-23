@@ -22,7 +22,7 @@
         "build": "encore production --progress"
     },
     "dependencies": {
-        "animejs": "^4.5.0",
+        "animejs": "^5.0.0",
         "prop-types": "^15.7.2",
         "react": "^19.3.0",
         "react-dom": "^19.3.1"
