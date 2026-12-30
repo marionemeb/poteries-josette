@@ -1,8 +1,8 @@
 {
     "devDependencies": {
-        "@babel/core": "^8.1.2",
-        "@babel/preset-env": "^8.0.7",
-        "@babel/preset-react": "^8.0.1",
+        "@babel/core": "^8.1.5",
+        "@babel/preset-env": "^8.1.5",
+        "@babel/preset-react": "^8.1.5",
         "@symfony/webpack-encore": "^7.2.1",
         "bootstrap": "^4.4.1",
         "jquery": "^3.8.0",
